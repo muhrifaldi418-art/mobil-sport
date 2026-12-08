@@ -1,0 +1,438 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #090909;
+    color: white;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(90deg, #850000, #e50914);
+    text-align: center;
+    padding: 28px;
+}
+
+header h1 {
+    font-size: 40px;
+    letter-spacing: 5px;
+}
+
+header p {
+    letter-spacing: 4px;
+    margin-top: 8px;
+    font-size: 12px;
+}
+
+/* NAVBAR */
+nav {
+    background: #151515;
+    padding: 18px 10px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 22px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 2px solid #e50914;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ff3030;
+}
+
+/* HERO */
+.hero {
+    min-height: 500px;
+    background:
+    linear-gradient(#0009, #000b),
+    url("https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=1400");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 30px;
+}
+
+.hero-content h2 {
+    font-size: 48px;
+    margin-bottom: 20px;
+    text-shadow: 0 0 15px black;
+}
+
+.hero-content p {
+    font-size: 17px;
+    line-height: 1.8;
+    max-width: 650px;
+    margin: auto auto 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: #e50914;
+    color: white;
+    text-decoration: none;
+    padding: 14px 28px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: white;
+    color: #e50914;
+    transform: scale(1.05);
+}
+
+/* JUDUL SECTION */
+section {
+    padding: 65px 7%;
+}
+
+section h2 {
+    color: #ff3030;
+    text-align: center;
+    font-size: 30px;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.subjudul {
+    text-align: center;
+    color: #aaa;
+    margin-bottom: 35px;
+    line-height: 1.7;
+}
+
+/* TENTANG */
+.tentang {
+    background: #151515;
+    text-align: center;
+}
+
+.tentang p {
+    max-width: 850px;
+    margin: auto;
+    color: #ccc;
+    line-height: 2;
+}
+
+/* CONTAINER DAN CARD */
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+.card {
+    width: 290px;
+    background: linear-gradient(145deg, #252525, #111);
+    border: 1px solid #333;
+    border-radius: 12px;
+    overflow: hidden;
+    padding-bottom: 20px;
+    transition: 0.4s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    border-color: #e50914;
+    box-shadow: 0 0 20px #680000;
+}
+
+.card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    transition: 0.4s;
+}
+
+.card:hover img {
+    transform: scale(1.05);
+}
+
+.card h3 {
+    color: #ff3030;
+    margin: 18px;
+    font-size: 21px;
+}
+
+.card p {
+    color: #ccc;
+    padding: 5px 18px;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.card p b {
+    color: #ff4545;
+}
+
+/* MOBIL TERMAHAL */
+.mahal {
+    background: #141414;
+}
+
+.catatan {
+    text-align: center;
+    color: #888;
+    margin-top: 25px;
+    font-size: 12px;
+}
+
+/* SPESIFIKASI */
+.spesifikasi {
+    background: #090909;
+}
+
+.spec-box {
+    width: 280px;
+    padding: 28px;
+    background: #1d1d1d;
+    border-left: 4px solid #e50914;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.spec-box:hover {
+    transform: translateY(-7px);
+    background: #292020;
+}
+
+.spec-box h3 {
+    color: #ff3030;
+    margin-bottom: 15px;
+}
+
+.spec-box p {
+    color: #ccc;
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+.engine {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    margin-top: 50px;
+    background: #191919;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+.engine img {
+    width: 45%;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.engine h3 {
+    color: #ff3030;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.engine p {
+    color: #ccc;
+    line-height: 1.9;
+}
+
+/* INTERIOR */
+.interior {
+    background: #151515;
+}
+
+/* PERBANDINGAN */
+.perbandingan {
+    background: #090909;
+}
+
+.table-wrap {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #1c1c1c;
+    min-width: 600px;
+}
+
+th {
+    background: #b90000;
+    color: white;
+}
+
+th, td {
+    padding: 17px;
+    text-align: center;
+    border: 1px solid #444;
+}
+
+tr:hover {
+    background: #292020;
+}
+
+/* EVOLUSI */
+.evolusi {
+    background: #151515;
+}
+
+.timeline {
+    max-width: 750px;
+    margin: auto;
+    border-left: 3px solid #e50914;
+    padding-left: 30px;
+}
+
+.era {
+    background: #222;
+    padding: 23px;
+    margin-bottom: 25px;
+    border-radius: 8px;
+    position: relative;
+    transition: 0.3s;
+}
+
+.era:hover {
+    transform: translateX(8px);
+    background: #302020;
+}
+
+.era::before {
+    content: "";
+    position: absolute;
+    left: -39px;
+    top: 28px;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: #ff3030;
+    border: 3px solid white;
+}
+
+.era span {
+    color: #ff4545;
+    font-weight: bold;
+}
+
+.era h3 {
+    margin: 10px 0;
+}
+
+.era p {
+    color: #ccc;
+    line-height: 1.7;
+}
+
+/* GALERI */
+.galeri {
+    background: #090909;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: 0.4s;
+    border: 1px solid #333;
+}
+
+.gallery img:hover {
+    transform: scale(1.04);
+    border-color: #ff3030;
+    box-shadow: 0 0 15px #8b0000;
+}
+
+/* FOOTER */
+footer {
+    background: linear-gradient(90deg, #800000, #c90000);
+    text-align: center;
+    padding: 30px;
+    line-height: 2;
+}
+
+footer h3 {
+    font-size: 25px;
+    letter-spacing: 3px;
+}
+
+/* RESPONSIVE HP */
+@media (max-width: 700px) {
+
+    header h1 {
+        font-size: 30px;
+    }
+
+    nav {
+        gap: 14px;
+    }
+
+    nav a {
+        font-size: 11px;
+    }
+
+    .hero {
+        min-height: 400px;
+    }
+
+    .hero-content h2 {
+        font-size: 30px;
+    }
+
+    section {
+        padding: 45px 5%;
+    }
+
+    section h2 {
+        font-size: 24px;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 380px;
+    }
+
+    .engine {
+        flex-direction: column;
+    }
+
+    .engine img {
+        width: 100%;
+        height: 220px;
+    }
+
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .gallery img {
+        height: 140px;
+    }
+}
